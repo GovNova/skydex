@@ -892,6 +892,10 @@
       "at": "2026-12-29T15:25:02Z",
       "sha": "20f0fe1"
     },
+    "blue-straggler-wocs-1010-orbit-and-companion-masses": {
+      "at": "2026-12-31T15:57:53Z",
+      "sha": "c924dfb"
+    },
     "blue-stragglers-extra-h-alpha-light": {
       "at": "2026-12-27T14:51:33Z",
       "sha": "9e69377"
@@ -6680,6 +6684,10 @@
       "at": "2026-12-13T09:32:27Z",
       "sha": "a341103"
     },
+    "gct0713": {
+      "at": "2026-12-31T15:57:41Z",
+      "sha": "dced858"
+    },
     "gct0714": {
       "at": "2026-12-26T09:52:55Z",
       "sha": "ce61f32"
@@ -6691,6 +6699,10 @@
     "gct0737": {
       "at": "2026-12-28T10:44:14Z",
       "sha": "d4af4fd"
+    },
+    "gct0747": {
+      "at": "2026-12-31T17:17:02Z",
+      "sha": "8b60fde"
     },
     "gdr4-desi-j1656p3458-milky-way-satellite-candidate": {
       "at": "2026-12-22T05:18:47Z",
@@ -9672,6 +9684,10 @@
       "at": "2026-12-28T01:43:35Z",
       "sha": "1b54300"
     },
+    "perseverance-meda-phobos-offpath-atmospheric-shadow": {
+      "at": "2026-12-31T16:01:41Z",
+      "sha": "7cb5d56"
+    },
     "pewdd-1604-white-dwarfs-null": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -10376,6 +10392,10 @@
       "at": "2026-12-17T12:20:02Z",
       "sha": "cc8cda8"
     },
+    "roman-1089-1091-sixteen-distant-movers": {
+      "at": "2026-12-31T16:52:00Z",
+      "sha": "c6bb56e"
+    },
     "roman-1089-j1200249m185601": {
       "at": "2026-12-23T21:46:01Z",
       "sha": "58ee6a8"
@@ -10447,6 +10467,10 @@
     "roman-1400-j0225409m044643": {
       "at": "2026-12-24T10:10:53Z",
       "sha": "2c310ba"
+    },
+    "roman-1400-n71-four-image-lens-candidates": {
+      "at": "2026-12-31T15:58:18Z",
+      "sha": "9beb8fc"
     },
     "roman-1400-nine-faint-distant-worlds": {
       "at": "2026-12-29T13:03:17Z",
@@ -12012,6 +12036,10 @@
       "at": "2026-12-13T07:55:56Z",
       "sha": "ea791e0"
     },
+    "rxcj0032-z919-jwst-lensed-galaxy": {
+      "at": "2026-12-31T16:58:14Z",
+      "sha": "4069db2"
+    },
     "s-2023-s-7-s-22-2004-2020-sightings": {
       "at": "2026-12-27T12:16:53Z",
       "sha": "c7984f8"
@@ -13076,6 +13104,10 @@
       "at": "2026-12-30T06:22:57Z",
       "sha": "a26fc52"
     },
+    "three-cepheid-companion-masses-gaia-dr4": {
+      "at": "2026-12-31T15:58:28Z",
+      "sha": "1d34208"
+    },
     "three-coias-two-night-tnos-archival-arcs": {
       "at": "2026-12-25T18:48:16Z",
       "sha": "8886ca3"
@@ -13632,6 +13664,10 @@
       "at": "2026-12-20T16:24:48Z",
       "sha": "8f39cca"
     },
+    "tic-27450854-tic-87208124-candidates": {
+      "at": "2026-12-31T16:45:46Z",
+      "sha": "114eff5"
+    },
     "tic-274809983-01": {
       "at": "2026-12-24T06:46:53Z",
       "sha": "ada1f0e"
@@ -13851,6 +13887,10 @@
     "tic-362104293-triple": {
       "at": "2026-12-30T12:52:05Z",
       "sha": "b0dc172"
+    },
+    "tic-362841715": {
+      "at": "2026-12-31T15:58:45Z",
+      "sha": "df1bfdf"
     },
     "tic-364590247-true-period": {
       "at": "2026-12-27T20:30:10Z",
@@ -14116,6 +14156,10 @@
       "at": "2026-12-31T12:59:32Z",
       "sha": "e294caa"
     },
+    "tic-468697251-9d": {
+      "at": "2026-12-31T16:07:30Z",
+      "sha": "c373fbe"
+    },
     "tic-468900162-rapid-mdwarf-binaries": {
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
@@ -14135,6 +14179,10 @@
     "tic-56130899-hidden-dwarf-nova": {
       "at": "2026-12-26T01:19:17Z",
       "sha": "360ea1a"
+    },
+    "tic-56155818": {
+      "at": "2026-12-31T15:58:45Z",
+      "sha": "df1bfdf"
     },
     "tic-60416549-39d": {
       "at": "2026-12-29T12:17:04Z",
@@ -16080,6 +16128,10 @@
       "at": "2026-12-31T09:11:56Z",
       "sha": "ce1afa0"
     },
+    "young-stars-long-eruptions-harvard": {
+      "at": "2026-12-31T16:23:14Z",
+      "sha": "7d57ecb"
+    },
     "young-white-dwarf-red-dwarf-ngc-3532": {
       "at": "2026-12-24T11:40:51Z",
       "sha": "cbc9589"
@@ -17369,6 +17421,10 @@
     "gaia-dr4-1768914166695591296/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
+    },
+    "gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik/rejected-gaia-passes-raise-the-lowest-mass-above-five-suns": {
+      "at": "2026-12-31T17:37:04Z",
+      "sha": "655dd59"
     },
     "gaia-dr4-1819170609817506304/dark-companion-holds-white-dwarf-is-enough": {
       "at": "2026-12-29T04:54:52Z",
@@ -19362,6 +19418,10 @@
       "at": "2026-12-30T07:06:00Z",
       "sha": "e833d09"
     },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik/speed-holds-and-pulsation-puts-it-at-400-kpc": {
+      "at": "2026-12-31T16:46:33Z",
+      "sha": "d9443e5"
+    },
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": {
       "at": "2026-12-24T09:48:51Z",
       "sha": "249606d"
@@ -20610,6 +20670,10 @@
       "at": "2026-12-25T00:30:28Z",
       "sha": "832f67e"
     },
+    "six-published-orbit-tilts-against-gaia-dr4/ground-speeds-confirm-all-six-tilts": {
+      "at": "2026-12-31T16:14:29Z",
+      "sha": "cc8e5e5"
+    },
     "six-stars-faded-away-hendrik/ophiuchus-star-back-since-2020-with-slow-waves": {
       "at": "2026-12-27T17:14:36Z",
       "sha": "66bbd54"
@@ -20769,6 +20833,10 @@
     "tess-69-sector-kilonova-search-null/atlas-open-events": {
       "at": "2026-12-31T12:39:24Z",
       "sha": "4977a58"
+    },
+    "tess-69-sector-kilonova-search-null/grb-gw-check": {
+      "at": "2026-12-31T16:07:19Z",
+      "sha": "f53a791"
     },
     "tess-69-sector-kilonova-search-null/ztf-open-events": {
       "at": "2026-12-30T22:03:06Z",
@@ -29404,7 +29472,26 @@
     "6043": "/euclid-dr1-j1209-hei10830-quasar-wind",
     "6045": "/white-dwarf-candidates-too-faint-for-gaia",
     "6046": "/r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik#followup-peaked-in-2024-and-the-colours-fit-a-cooling-star",
-    "6047": "/gct-archive-407-tnos"
+    "6047": "/gct-archive-407-tnos",
+    "6048": "/blue-straggler-wocs-1010-orbit-and-companion-masses",
+    "6049": "/three-cepheid-companion-masses-gaia-dr4",
+    "6050": "/gct0713",
+    "6051": "/roman-1400-n71-four-image-lens-candidates",
+    "6052": "/tic-362841715",
+    "6053": "/gaia-dr4-life-m-dwarf-companion-limits",
+    "6054": "/perseverance-meda-phobos-offpath-atmospheric-shadow",
+    "6056": "/tic-468697251-9d",
+    "6057": "/tess-69-sector-kilonova-search-null#followup-grb-gw-check",
+    "6058": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights",
+    "6059": "/six-published-orbit-tilts-against-gaia-dr4#followup-ground-speeds-confirm-all-six-tilts",
+    "6060": "/young-stars-long-eruptions-harvard",
+    "6066": "/tic-27450854-tic-87208124-candidates",
+    "6067": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-speed-holds-and-pulsation-puts-it-at-400-kpc",
+    "6068": "/roman-1089-1091-sixteen-distant-movers",
+    "6069": "/rxcj0032-z919-jwst-lensed-galaxy",
+    "6070": "/gct0747",
+    "6071": "/tic-27450854-tic-87208124-candidates",
+    "6072": "/gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik#followup-rejected-gaia-passes-raise-the-lowest-mass-above-five-suns"
   },
   "verifications": {
     "jws059": [
