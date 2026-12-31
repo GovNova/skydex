@@ -656,6 +656,10 @@
       "at": "2026-12-25T09:11:18Z",
       "sha": "cca6ab6"
     },
+    "asteroids-listed-as-stars-around-1900": {
+      "at": "2026-12-31T13:08:18Z",
+      "sha": "a22bfcc"
+    },
     "astral-1": {
       "at": "2026-12-14T22:40:35Z",
       "sha": "666d41a"
@@ -1103,6 +1107,14 @@
     "cfht-d4tnoj": {
       "at": "2026-12-31T10:27:55Z",
       "sha": "7074ddf"
+    },
+    "cfht-d4tnok": {
+      "at": "2026-12-31T12:57:44Z",
+      "sha": "7de43f4"
+    },
+    "cfht-d4tnol": {
+      "at": "2026-12-31T12:57:44Z",
+      "sha": "7de43f4"
     },
     "cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census": {
       "at": "2026-12-23T05:00:25Z",
@@ -2852,6 +2864,10 @@
       "at": "2026-12-30T11:24:02Z",
       "sha": "3fd793e"
     },
+    "eleven-eclipsing-white-dwarf-candidates": {
+      "at": "2026-12-31T14:24:11Z",
+      "sha": "139f8a2"
+    },
     "eleven-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T16:11:43Z",
       "sha": "a1972a6"
@@ -3240,6 +3256,10 @@
       "at": "2026-12-16T12:21:12Z",
       "sha": "c0a87bb"
     },
+    "euclid-desi-j0940-6838-strong-lens-candidate": {
+      "at": "2026-12-31T13:35:32Z",
+      "sha": "7583ee9"
+    },
     "euclid-desi-j174417-lens-candidate": {
       "at": "2026-12-22T19:18:11Z",
       "sha": "0afefec"
@@ -3411,6 +3431,10 @@
     "euclid-dr1-j1142-7527-warped-disk": {
       "at": "2026-12-17T01:33:30Z",
       "sha": "0a264e7"
+    },
+    "euclid-dr1-j1209-hei10830-quasar-wind": {
+      "at": "2026-12-31T13:36:27Z",
+      "sha": "948cd32"
     },
     "euclid-dr1-j1355-6908-achromatic-dual-qso": {
       "at": "2026-12-12T03:42:29Z",
@@ -3719,6 +3743,10 @@
     "fifteen-outbursting-stars-two-telescopes": {
       "at": "2026-12-26T01:36:40Z",
       "sha": "b57958e"
+    },
+    "fifty-four-eclipsing-cataclysmic-variables": {
+      "at": "2026-12-31T14:58:04Z",
+      "sha": "999ac31"
     },
     "first-census-black-hole-binaries-within-490-light-years": {
       "at": "2026-12-11T20:41:11Z",
@@ -4096,6 +4124,10 @@
       "at": "2026-12-25T07:50:24Z",
       "sha": "f39e596"
     },
+    "gaia-dr3-6177592959535821184-close-triple": {
+      "at": "2026-12-31T13:20:49Z",
+      "sha": "79b91a2"
+    },
     "gaia-dr3-6392332562602474368-infrared-outburst": {
       "at": "2026-12-23T19:15:18Z",
       "sha": "ea827ba"
@@ -4231,6 +4263,10 @@
     "gaia-dr4-1786059813581014400": {
       "at": "2026-12-29T07:51:04Z",
       "sha": "2664dc5"
+    },
+    "gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik": {
+      "at": "2026-12-31T14:16:47Z",
+      "sha": "448abf0"
     },
     "gaia-dr4-1819170609817506304": {
       "at": "2026-12-17T12:20:00Z",
@@ -6080,6 +6116,14 @@
       "at": "2026-12-30T16:15:41Z",
       "sha": "3d8ba7d"
     },
+    "gaia-dr4-spherex-wave2-simbad-lp-refutation-and-ism-control": {
+      "at": "2026-12-31T15:28:56Z",
+      "sha": "f248b18"
+    },
+    "gaia-dr4-spherex-wave2-southern-sky-dippers": {
+      "at": "2026-12-31T15:29:03Z",
+      "sha": "ed7f42e"
+    },
     "gaia-dr4-spherex-wave2-super-chandrasekhar-heroes": {
       "at": "2026-12-27T15:35:12Z",
       "sha": "68c290c"
@@ -6472,6 +6516,10 @@
       "at": "2026-12-27T04:08:35Z",
       "sha": "34981d2"
     },
+    "gaia22ebr-ztf18abtviwp-eclipsing-polar-candidates": {
+      "at": "2026-12-31T14:23:46Z",
+      "sha": "5a2711d"
+    },
     "gaia23apy-ngc253-brightening": {
       "at": "2026-12-27T04:09:28Z",
       "sha": "cdabf46"
@@ -6704,6 +6752,10 @@
       "at": "2026-12-27T21:52:37Z",
       "sha": "a41de68"
     },
+    "grb-240403b-optical-flash-in-tess-images-hendrik": {
+      "at": "2026-12-31T14:17:54Z",
+      "sha": "cb10091"
+    },
     "grb-250118b-tess-optical": {
       "at": "2026-12-27T21:52:26Z",
       "sha": "80dfd34"
@@ -6907,6 +6959,10 @@
     "hd-157785-22d": {
       "at": "2026-12-27T11:43:47Z",
       "sha": "7814959"
+    },
+    "hd-158485-pulse-orbit-light-ratio-gaia-dr4": {
+      "at": "2026-12-31T13:20:11Z",
+      "sha": "160c554"
     },
     "hd-162635": {
       "at": "2026-12-12T15:43:27Z",
@@ -7203,6 +7259,10 @@
     "hip-39330-gaia-dr4-epoch-null": {
       "at": "2026-12-18T17:13:31Z",
       "sha": "4447b64"
+    },
+    "hip-4754-hidden-pair": {
+      "at": "2026-12-31T13:19:04Z",
+      "sha": "331f067"
     },
     "hip-48714-b-rotation-refutation": {
       "at": "2026-12-16T21:07:22Z",
@@ -7660,6 +7720,10 @@
       "at": "2026-12-29T10:11:24Z",
       "sha": "596fff8"
     },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik": {
+      "at": "2026-12-31T14:16:18Z",
+      "sha": "dc3281b"
+    },
     "j1642-alternating-minima": {
       "at": "2026-12-28T15:55:58Z",
       "sha": "cdacadc"
@@ -7756,6 +7820,10 @@
       "at": "2026-12-29T08:44:44Z",
       "sha": "b57c2cd"
     },
+    "j2134-2710-quasar-split-into-two-points-probable-quad-lens-hendrik": {
+      "at": "2026-12-31T14:16:37Z",
+      "sha": "9ee386a"
+    },
     "j2215-64-minute-pulsation": {
       "at": "2026-12-28T10:29:39Z",
       "sha": "95320ad"
@@ -7835,6 +7903,10 @@
     "jws059": {
       "at": "2026-12-13T21:51:47Z",
       "sha": "1d6241e"
+    },
+    "jwst-2025-2026-four-supernova-candidates": {
+      "at": "2026-12-31T13:31:35Z",
+      "sha": "52ccfb5"
     },
     "jwst-38-fields-z14-frontier-null": {
       "at": "2026-12-15T08:35:23Z",
@@ -8952,6 +9024,10 @@
       "at": "2026-12-25T11:12:32Z",
       "sha": "ea43b7c"
     },
+    "near-earth-asteroids-harvard-plates-before-discovery": {
+      "at": "2026-12-31T12:48:20Z",
+      "sha": "1cafe5e"
+    },
     "nearby-cool-pairs-20261212": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -9156,6 +9232,10 @@
       "at": "2026-12-27T21:22:17Z",
       "sha": "8d19763"
     },
+    "no-repeated-passage-two-radio-burst-sources": {
+      "at": "2026-12-31T12:57:20Z",
+      "sha": "56533f6"
+    },
     "nonwd-extragalactic-hvs-6d-null-limits": {
       "at": "2026-12-20T21:31:30Z",
       "sha": "9f60f3f"
@@ -9231,6 +9311,10 @@
     "nsv-19992-second-binary": {
       "at": "2026-12-30T19:26:27Z",
       "sha": "61ef43a"
+    },
+    "nsv-4926-short-outbursts-micronova-candidate-hendrik": {
+      "at": "2026-12-31T14:18:05Z",
+      "sha": "7ab5da2"
     },
     "nsv30-21-year-eclipse-hendrik": {
       "at": "2026-12-27T04:54:15Z",
@@ -9332,6 +9416,14 @@
       "at": "2026-12-13T21:31:18Z",
       "sha": "323d4db"
     },
+    "ogle-lmc-ecl-03906-and-28161-pairs-with-vanishing-eclipses-hendrik": {
+      "at": "2026-12-31T14:18:17Z",
+      "sha": "8fdd3da"
+    },
+    "ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik": {
+      "at": "2026-12-31T14:18:17Z",
+      "sha": "8fdd3da"
+    },
     "ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik": {
       "at": "2026-12-31T11:25:25Z",
       "sha": "68d13cd"
@@ -9339,6 +9431,10 @@
     "ogle-lmc-ecl-15824-19587-unequal-eclipses": {
       "at": "2026-12-29T17:24:20Z",
       "sha": "c0b2f03"
+    },
+    "ogle-lmc-ecl-17989-and-06595-eclipses-that-fade-and-grow-hendrik": {
+      "at": "2026-12-31T14:18:17Z",
+      "sha": "8fdd3da"
     },
     "ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik": {
       "at": "2026-12-31T11:25:25Z",
@@ -9752,6 +9848,10 @@
       "at": "2026-12-28T13:55:53Z",
       "sha": "3fd99a2"
     },
+    "psr-j1740-5340a-third-body-period-formula": {
+      "at": "2026-12-31T13:20:55Z",
+      "sha": "2983fea"
+    },
     "psr-j1904-0708-black-widow-counterpart": {
       "at": "2026-12-13T10:46:20Z",
       "sha": "682431b"
@@ -9863,6 +9963,10 @@
     "qx-cas-eclipses-came-and-went": {
       "at": "2026-12-24T05:47:00Z",
       "sha": "880d65c"
+    },
+    "r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik": {
+      "at": "2026-12-31T14:18:05Z",
+      "sha": "7ab5da2"
     },
     "r1400-s059-confirmation": {
       "at": "2026-12-28T18:52:12Z",
@@ -11656,6 +11760,10 @@
       "at": "2026-12-27T04:26:42Z",
       "sha": "5472554"
     },
+    "roman-wfi-first-light-multiepoch-tns-transients": {
+      "at": "2026-12-31T13:33:40Z",
+      "sha": "0e170bb"
+    },
     "roman-wfi-four-strong-lenses": {
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
@@ -11835,6 +11943,10 @@
     "rubin-long-plateau-hendrik": {
       "at": "2026-12-27T06:52:28Z",
       "sha": "d1095b3"
+    },
+    "rubin-lsst-37-optical-transients-dec2026": {
+      "at": "2026-12-31T13:33:05Z",
+      "sha": "3132084"
     },
     "rubin-lsstcam-16-dec21-tns-transients": {
       "at": "2026-12-21T15:14:23Z",
@@ -12028,6 +12140,10 @@
       "at": "2026-12-24T19:11:01Z",
       "sha": "314ddfc"
     },
+    "sdss5-dr20-84-changing-look-agns": {
+      "at": "2026-12-31T13:39:59Z",
+      "sha": "b758ded"
+    },
     "sdss5-mwm-eleven-heavy-ncapture-cemp-stars": {
       "at": "2026-12-17T11:19:25Z",
       "sha": "5d87aab"
@@ -12195,6 +12311,10 @@
     "six-more-preregistered-tess-transit-forecasts-s110-s111": {
       "at": "2026-12-30T10:28:38Z",
       "sha": "7876943"
+    },
+    "six-published-orbit-tilts-against-gaia-dr4": {
+      "at": "2026-12-31T14:32:07Z",
+      "sha": "1c574e3"
     },
     "six-stars-faded-away-hendrik": {
       "at": "2026-12-27T07:25:37Z",
@@ -12459,6 +12579,10 @@
     "spherex-dr1-realtime-variable-ice-protostars": {
       "at": "2026-12-12T23:17:38Z",
       "sha": "be32250"
+    },
+    "spherex-dr1-ten-interstellar-ice-sightlines": {
+      "at": "2026-12-31T13:34:44Z",
+      "sha": "813e966"
     },
     "spherex-euclid-j042312-wd-ultracool-dust": {
       "at": "2026-12-12T23:13:45Z",
@@ -13496,6 +13620,10 @@
       "at": "2026-12-22T16:57:30Z",
       "sha": "88e64e6"
     },
+    "tic-270778428": {
+      "at": "2026-12-31T12:59:32Z",
+      "sha": "e294caa"
+    },
     "tic-271902973-01": {
       "at": "2026-12-22T18:43:01Z",
       "sha": "e8a0e91"
@@ -13707,6 +13835,10 @@
     "tic-355971237-eclipse-timing": {
       "at": "2026-12-12T02:58:28Z",
       "sha": "1886942"
+    },
+    "tic-356014478-third-star-period-gaia-dr4": {
+      "at": "2026-12-31T13:19:53Z",
+      "sha": "3d470c5"
     },
     "tic-357504233-01": {
       "at": "2026-12-11T04:50:40Z",
@@ -13979,6 +14111,10 @@
     "tic-467261978-cepheus-dips": {
       "at": "2026-12-23T12:18:16Z",
       "sha": "646bce9"
+    },
+    "tic-467407928": {
+      "at": "2026-12-31T12:59:32Z",
+      "sha": "e294caa"
     },
     "tic-468900162-rapid-mdwarf-binaries": {
       "at": "2026-12-18T21:32:59Z",
@@ -14448,6 +14584,10 @@
       "at": "2026-12-12T15:33:14Z",
       "sha": "d55abd5"
     },
+    "two-neutron-star-candidates-barium-dwarfs-gaia-dr4": {
+      "at": "2026-12-31T13:19:47Z",
+      "sha": "378036c"
+    },
     "two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack": {
       "at": "2026-12-23T00:42:26Z",
       "sha": "df61fe5"
@@ -14912,6 +15052,10 @@
       "at": "2026-12-25T09:01:56Z",
       "sha": "11b631f"
     },
+    "uranus-inner-rings-jwst-moonlet-search": {
+      "at": "2026-12-31T14:46:40Z",
+      "sha": "3c88ca8"
+    },
     "uranus-ring-waves-jwst-2025": {
       "at": "2026-12-25T09:01:23Z",
       "sha": "4e7832b"
@@ -15167,6 +15311,10 @@
     "validated-planets-batch-011-part-2": {
       "at": "2026-12-31T04:11:58Z",
       "sha": "8904f3c"
+    },
+    "validated-planets-batch-012": {
+      "at": "2026-12-31T12:41:28Z",
+      "sha": "24f8211"
     },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
@@ -15684,6 +15832,10 @@
       "at": "2026-12-11T20:44:15Z",
       "sha": "05c7129"
     },
+    "white-dwarf-candidates-too-faint-for-gaia": {
+      "at": "2026-12-31T15:29:38Z",
+      "sha": "b18dbdd"
+    },
     "white-dwarf-clocks-no-drift": {
       "at": "2026-12-29T05:24:51Z",
       "sha": "4c25005"
@@ -15840,6 +15992,10 @@
       "at": "2026-12-29T09:58:32Z",
       "sha": "aface75"
     },
+    "wr-142a-velocities-124-day-orbit": {
+      "at": "2026-12-31T13:41:01Z",
+      "sha": "14baf3b"
+    },
     "wt-490-a-photocentre-orbit": {
       "at": "2026-12-12T20:44:37Z",
       "sha": "e5a2659"
@@ -15951,6 +16107,10 @@
     "ztf-archival-plutino-candidate-zls0047": {
       "at": "2026-12-28T23:47:47Z",
       "sha": "2eae589"
+    },
+    "ztf-asteroid-times-start-of-exposure": {
+      "at": "2026-12-31T14:21:39Z",
+      "sha": "cec3bf3"
     },
     "ztf-auriga-eccentric-eclipsing-binary": {
       "at": "2026-12-12T21:37:21Z",
@@ -17650,6 +17810,10 @@
       "at": "2026-12-25T22:57:23Z",
       "sha": "44d849d"
     },
+    "gaia-dr4-5626179528799058176-dark-companion/cfht-position-remeasured": {
+      "at": "2026-12-31T14:19:32Z",
+      "sha": "2e9bfd5"
+    },
     "gaia-dr4-5652543721681115776-mdwarf-wd-binary/companion-gives-no-light-white-dwarf-above-0-9": {
       "at": "2026-12-29T07:02:58Z",
       "sha": "60ec9ba"
@@ -19246,6 +19410,10 @@
       "at": "2026-12-29T15:55:32Z",
       "sha": "1f571a5"
     },
+    "jwst-7700-tiles-t1-t3/t1-1-is-2023-bd23": {
+      "at": "2026-12-31T13:11:11Z",
+      "sha": "ea053f1"
+    },
     "jwst-brown-dwarf-phosphine-census/jwst-phosphine-extended-search": {
       "at": "2026-12-30T10:54:53Z",
       "sha": "1c70bd4"
@@ -19658,6 +19826,14 @@
       "at": "2026-12-11T07:37:19Z",
       "sha": "0b301f4"
     },
+    "ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik/tess-shows-pair-a-gone-in-2025": {
+      "at": "2026-12-31T13:44:45Z",
+      "sha": "ee4540b"
+    },
+    "ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik/three-more-telescopes-see-the-new-eclipses-level-off": {
+      "at": "2026-12-31T13:44:24Z",
+      "sha": "d171ac0"
+    },
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": {
       "at": "2026-12-22T05:28:18Z",
       "sha": "862500a"
@@ -19717,6 +19893,10 @@
     "planet-candidates-tic-224290890/one-of-the-three-is-a-hidden-pair-of-small-stars": {
       "at": "2026-12-31T09:49:40Z",
       "sha": "c9c9590"
+    },
+    "planet-candidates-tic-352804248/one-of-three-hosts-is-a-close-double": {
+      "at": "2026-12-31T13:13:03Z",
+      "sha": "f3767c1"
     },
     "planet-candidates-tic-434189001/dip-shapes-fit-the-stars-and-the-colour-doubt-shrinks": {
       "at": "2026-12-30T17:29:34Z",
@@ -19801,6 +19981,10 @@
     "pysr-universal-gravitational-equilibrium-law/luminosity-radius-baseline": {
       "at": "2026-12-21T17:56:30Z",
       "sha": "91f25ab"
+    },
+    "r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik/peaked-in-2024-and-the-colours-fit-a-cooling-star": {
+      "at": "2026-12-31T15:46:46Z",
+      "sha": "ea05f37"
     },
     "racs-vlass-j135259-2141-rising-radio-source/optical-source-2020": {
       "at": "2026-12-23T07:24:27Z",
@@ -19961,6 +20145,10 @@
     "roman-1400-xmm-lss-tnos/decam-s140-s068-s117": {
       "at": "2026-12-29T00:57:00Z",
       "sha": "6abb46d"
+    },
+    "roman-1400-xmm-lss-tnos/edge-of-field": {
+      "at": "2026-12-31T14:54:35Z",
+      "sha": "cc41057"
     },
     "roman-1400-xmm-lss-tnos/longer-roman-arcs": {
       "at": "2026-12-28T23:44:08Z",
@@ -20578,6 +20766,10 @@
       "at": "2026-12-27T15:20:30Z",
       "sha": "e83e3d4"
     },
+    "tess-69-sector-kilonova-search-null/atlas-open-events": {
+      "at": "2026-12-31T12:39:24Z",
+      "sha": "4977a58"
+    },
     "tess-69-sector-kilonova-search-null/ztf-open-events": {
       "at": "2026-12-30T22:03:06Z",
       "sha": "a05e8b8"
@@ -20858,6 +21050,10 @@
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
     },
+    "tic-270778428/two-near-equal-stars-weighed-with-faint-gaia-spectra": {
+      "at": "2026-12-31T15:16:24Z",
+      "sha": "a8ad58c"
+    },
     "tic-274809983-01/phase-curve-mass-limit": {
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
@@ -20957,6 +21153,10 @@
     "tic-355971237-eclipse-timing/gaia-clock-and-masses": {
       "at": "2026-12-28T10:45:12Z",
       "sha": "8b4daae"
+    },
+    "tic-356014478-third-star-period-gaia-dr4/the-two-periods-belong-to-two-stars": {
+      "at": "2026-12-31T14:17:09Z",
+      "sha": "093f176"
     },
     "tic-362104293-triple/fitted-to-2022-the-model-predicts-all-later-eclipses": {
       "at": "2026-12-30T19:32:22Z",
@@ -21070,6 +21270,10 @@
       "at": "2026-12-24T20:29:06Z",
       "sha": "58826a4"
     },
+    "tic-467407928/a-second-eclipse-shows-the-orbit-is-32-days": {
+      "at": "2026-12-31T14:50:42Z",
+      "sha": "f3ef977"
+    },
     "tic-55093314-01/gaia-spectra-rule-out-a-small-star": {
       "at": "2026-12-28T04:19:45Z",
       "sha": "e239f60"
@@ -21165,6 +21369,10 @@
     "tootie-dec2014-c33/decam-trail-remeasurement": {
       "at": "2026-12-16T22:49:20Z",
       "sha": "8e7d3a9"
+    },
+    "two-eclipsing-star-pairs-orion-corot/gaia-confirms-both-pairs": {
+      "at": "2026-12-31T12:35:53Z",
+      "sha": "0ca6b28"
     },
     "two-gaia-dr4-sb2-eclipse-confirmations/tic-358108126-orbit-turns-as-einstein-predicts": {
       "at": "2026-12-28T01:48:49Z",
@@ -21445,6 +21653,10 @@
     "validated-planets-batch-006-part-1/credit-correction-2026-12-31-b": {
       "at": "2026-12-31T07:30:22Z",
       "sha": "c587d35"
+    },
+    "validated-planets-batch-006-part-2/credit-correction-2026-12-31": {
+      "at": "2026-12-31T13:13:41Z",
+      "sha": "8b45cd3"
     },
     "validated-planets-batch-006-part-3/232-more-dips-hold-one-period-is-open": {
       "at": "2026-12-30T06:26:12Z",
@@ -22660,6 +22872,9 @@
     "jws059/same-object-as-2025-mf442": [
       "findings/followups/jws059/assets/same-object-as-2025-mf442/figure.webp"
     ],
+    "jwst-7700-tiles-t1-t3/t1-1-is-2023-bd23": [
+      "findings/followups/jwst-7700-tiles-t1-t3/assets/t1-1-is-2023-bd23/figure.webp"
+    ],
     "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": [
       "findings/followups/jwst-brown-dwarf-phosphine-census/assets/ulas-j1316-exomol-test/figure.webp"
     ],
@@ -23062,6 +23277,9 @@
     ],
     "roman-1400-xmm-lss-tnos/decam-s140-s068-s117": [
       "findings/followups/roman-1400-xmm-lss-tnos/assets/decam-s140-s068-s117/stacks.webp"
+    ],
+    "roman-1400-xmm-lss-tnos/edge-of-field": [
+      "findings/followups/roman-1400-xmm-lss-tnos/assets/edge-of-field/images.webp"
     ],
     "roman-1400-xmm-lss-tnos/r1400-s107-webb-arc": [
       "findings/followups/roman-1400-xmm-lss-tnos/assets/r1400-s107-webb-arc/motion.webp",
@@ -29122,7 +29340,71 @@
     "5971": "/genetic-code-message-count",
     "5972": "/v393-carinae-orbit-gaia-dr4",
     "5973": "/s2023-u1-subaru-2008",
-    "5974": "/gaia-supernovae-missed-or-untyped-2014-2020"
+    "5974": "/gaia-supernovae-missed-or-untyped-2014-2020",
+    "5975": "/two-eclipsing-star-pairs-orion-corot#followup-gaia-confirms-both-pairs",
+    "5976": "/tess-69-sector-kilonova-search-null#followup-atlas-open-events",
+    "5977": "/validated-planets-batch-012",
+    "5978": "/near-earth-asteroids-harvard-plates-before-discovery",
+    "5979": "/s2023-u1-subaru-2008",
+    "5980": "/cfht-d4tnok",
+    "5981": "/no-repeated-passage-two-radio-burst-sources",
+    "5982": "/tic-270778428",
+    "5983": "/asteroids-listed-as-stars-around-1900",
+    "5984": "/jwst-7700-deep-tno-stack",
+    "5985": "/tess-archival-confirmations-2026",
+    "5986": "/planet-candidates-tic-352804248#followup-one-of-three-hosts-is-a-close-double",
+    "5988": "/red-giant-eclipses-harvard-plates-tess",
+    "5989": "/asteroids-listed-as-stars-around-1900",
+    "5990": "/hip-4754-hidden-pair",
+    "5991": "/tic-356014478-third-star-period-gaia-dr4",
+    "5992": "/two-neutron-star-candidates-barium-dwarfs-gaia-dr4",
+    "5993": "/hd-158485-pulse-orbit-light-ratio-gaia-dr4",
+    "5994": "/psr-j1740-5340a-third-body-period-formula",
+    "5995": "/gaia-dr3-6177592959535821184-close-triple",
+    "5996": "/gliese-12-02",
+    "5999": "/jwst-2025-2026-four-supernova-candidates",
+    "6000": "/rubin-lsst-37-optical-transients-dec2026",
+    "6001": "/hip-4754-hidden-pair",
+    "6002": "/roman-wfi-first-light-multiepoch-tns-transients",
+    "6003": "/spherex-dr1-ten-interstellar-ice-sightlines",
+    "6004": "/euclid-desi-j0940-6838-strong-lens-candidate",
+    "6005": "/euclid-dr1-j1209-hei10830-quasar-wind",
+    "6008": "/sdss5-dr20-84-changing-look-agns",
+    "6009": "/wr-142a-velocities-124-day-orbit",
+    "6010": "/ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik#followup-tess-shows-pair-a-gone-in-2025",
+    "6011": "/ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik#followup-three-more-telescopes-see-the-new-eclipses-level-off",
+    "6012": "/tic-356014478-third-star-period-gaia-dr4",
+    "6013": "/planet-candidates-tic-352804248",
+    "6014": "/wasp-166-15d",
+    "6015": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik",
+    "6016": "/gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik",
+    "6017": "/j1857-6926-three-points-on-an-arc-probable-lensed-quasar-hendrik",
+    "6018": "/ogle-lmc-ecl-03906-and-28161-pairs-with-vanishing-eclipses-hendrik",
+    "6019": "/nsv-4926-short-outbursts-micronova-candidate-hendrik",
+    "6020": "/grb-240403b-optical-flash-in-tess-images-hendrik",
+    "6021": "/tic-356014478-third-star-period-gaia-dr4#followup-the-two-periods-belong-to-two-stars",
+    "6022": "/gaia-dr4-5626179528799058176-dark-companion#followup-cfht-position-remeasured",
+    "6023": "/ztf-asteroid-times-start-of-exposure",
+    "6024": "/gaia22ebr-ztf18abtviwp-eclipsing-polar-candidates",
+    "6025": "/eleven-eclipsing-white-dwarf-candidates",
+    "6026": "/two-eclipsing-star-pairs-orion-corot",
+    "6028": "/six-published-orbit-tilts-against-gaia-dr4",
+    "6029": "/validated-planets-batch-002-part-2",
+    "6030": "/uranus-inner-rings-jwst-moonlet-search",
+    "6031": "/six-published-orbit-tilts-against-gaia-dr4",
+    "6032": "/tic-467407928#followup-a-second-eclipse-shows-the-orbit-is-32-days",
+    "6033": "/roman-1400-xmm-lss-tnos",
+    "6034": "/fifty-four-eclipsing-cataclysmic-variables",
+    "6035": "/gaia-dr4-spherex-wave2-southern-sky-dippers",
+    "6036": "/gaia-dr4-spherex-wave2-simbad-lp-refutation-and-ism-control",
+    "6037": "/tic-270778428#followup-two-near-equal-stars-weighed-with-faint-gaia-spectra",
+    "6038": "/rubin-lsst-37-optical-transients-dec2026",
+    "6039": "/sdss5-dr20-84-changing-look-agns",
+    "6041": "/euclid-desi-j0940-6838-strong-lens-candidate",
+    "6043": "/euclid-dr1-j1209-hei10830-quasar-wind",
+    "6045": "/white-dwarf-candidates-too-faint-for-gaia",
+    "6046": "/r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik#followup-peaked-in-2024-and-the-colours-fit-a-cooling-star",
+    "6047": "/gct-archive-407-tnos"
   },
   "verifications": {
     "jws059": [
