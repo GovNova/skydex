@@ -1,0 +1,13 @@
+{
+ "laufwerk": "/Volumes/Daten",
+ "ordner": "tess_suche",
+ "muss_eigenes_laufwerk_sein": true,
+ "mindestens_frei_gb": 20,
+ "sektor": 54,
+ "max_mpc": 100,
+ "gleichzeitige_abrufe": 8,
+ "rechenprozesse": 3,
+ "kuenstliche_je_chip": 200,
+ "min_breite": 15,
+ "saat": 54
+}

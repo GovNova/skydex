@@ -1,0 +1,14 @@
+{
+ "laufwerk": "/tmp/tess_lauf",
+ "ordner": "tess_suche",
+ "muss_eigenes_laufwerk_sein": false,
+ "mindestens_frei_gb": 8,
+ "sektor": 54,
+ "max_mpc": 100,
+ "gleichzeitige_abrufe": 24,
+ "rechenprozesse": 3,
+ "kuenstliche_je_chip": 200,
+ "min_breite": 15,
+ "saat": 54,
+ "minuten_je_aufruf": 6
+}
