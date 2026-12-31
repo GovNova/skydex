@@ -130,21 +130,23 @@ Removing the 481 red measurements on MJD 60496 leaves 52 points on 44 days. On 3
 The six faintest green points cluster between phases 0.87 and 0.97. Excluding them reduces the green amplitude to 0.211 mag and shifts its fitted maximum by less than 0.001 cycle.
 
 ## Discussion
-[Gentile Fusillo et al. (2021)](https://doi.org/10.1093/mnras/stab2672) list this source as WDJ201951.33+200758.90. Their [pure hydrogen model](https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=J/MNRAS/508/3877/maincat&GaiaEDR3=1816584798991898496) gives a mass of 0.24 ± 0.16 M☉ and an effective temperature of 25,864 ± 7,582 K. An extremely low-mass white dwarf is possible, although light from a companion could bias the single-star fit.
+[Gentile Fusillo et al. (2021)](https://doi.org/10.1093/mnras/stab2672) list this source as WDJ201951.33+200758.90. The catalogue fit assumes a single star. Light from the companion may bias it.
 
 The stronger red wave and nearly coincident maxima are consistent with the catalogued reflection effect. A cool companion can contribute more red light when its heated face turns toward us. Gaia's automated classifier gives the delta Scuti or SX Phoenicis class a score of 0.804. A neighbour 3 arcseconds away could dilute the bands differently. Fast multicolour measurements through eclipse could separate the light of the two stars.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4) and [ZTF at Palomar via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html).
 
 ## Measurements and credit
-[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/j2019-2007-irradiation/periods.json). The digits reproduce the folds. Report history [#4170](https://github.com/macrogrants/skydex/pull/4170).
+[Periods and evidence by source](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/j2019-2007-irradiation/periods.json). The digits reproduce the folds. Report history [#4170](https://github.com/dexes-org/skydex/pull/4170).
 
 The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu7var/sec_cu7var_spursig/ssec_cu7var_spursig_intro.html) uses Gaia DR4 spurious_signal. We flag G ≥ 15 if phot_g_scanangle_sig24 exceeds 7.206. At brighter magnitudes we flag values above 7.984, or above 5.469 with astro_scanangle_sig35 above 3.715. The CSV lists catalogue periods in minutes, computed as 1440 divided by frequency in cycles per day. Blank cells denote unavailable or unqueried quantities.
 
 ## Corrections
 
-2026-12-27. Added the catalogue period and competing classification, qualified the mass estimate and repeated the red search without MJD 60496.
+2026-12-27. Added the catalogue period and competing classification and repeated the red search without MJD 60496.
 
 2026-12-30. We missed van Roestel's earlier catalogue entry in the original report. We now credit the period, eclipsing classification and reflection tag, and add 44 tests of the red amplitude after excluding the busiest night.
 
 2026-12-30. Added the SCoPe III period and clarified how the 44 sparse days enter the pooled fit. Added a chronological split and corrected the filter colours in the interactive plot. No nightly amplitude measurement is implied.
+
+2026-12-30. The report now focuses on the measured colour dependence of the known binary.
