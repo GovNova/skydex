@@ -420,3 +420,72 @@ As a control, I repeated the whole sum in nine displaced skies. None gives a sig
 I found no match in the MPC orbit catalogue, in the isolated tracklets, in the MPC service for near duplicates, in the lists of Huang et al. or in the tables on Skydex, checked again on 31 December. The comparison with objects whose orbits are poorly known is limited by their large uncertainties.
 
 The MPC submission ID is added to the three positions of June 2021 of SLLTNZ9, SLLTNG45 and SLLTNG46.
+
+
+## Added on 1 January 2027, eighteenth update
+
+**Two DECam fields of March 2014 (SLLTNG54 to SLLTNG66).** The images belong to programme 2014A-0313 (PI Vivas), made for another purpose: 155 exposures, mostly in the g and r filters, on the nights of 7, 8 and 9 March 2014 (Chilean dates), at right ascension 152.3, declination -2.4 and right ascension 154.3, declination -0.8. I added the images of each night along the possible motions, then kept the motions that one orbit can explain on all three nights.
+
+Each field gave 13 tracks above the limit that I use for these fields. In 24 copies of the sky, where the nights are shifted and no real link can exist, 0.2 and 0.3 tracks are expected by chance. All 26 appear as points in the images when I follow their motion, and are weaker or absent when I add the same images without following it. In a few cases one night is weak. This check uses mostly the same exposures as the search, so it is not an independent detection.
+
+**Two weak cases.** SLLTNG58 and SLLTNG59 have the lowest linking scores of the 13 (13.2 and 11.4, where the limit is 10), in the range where a chance link is less unlikely. For SLLTNG58, one night is faint and the signal of the last night is 1.6 arcseconds from the place that the search gave. SLLTNG59 is a moving object of the outer Solar System, but its distance is so uncertain that it could be a Centaur, inside the orbit of Neptune on average, and not a TNO. Both need another date.
+
+**Objects that are not mine.** Eleven of the 26 are already known or reported:
+
+- 2019 AO142, 2014 FJ70 and 2026 EY139 have MPC designations. For 2026 EY139, designated in 2026, one orbit fits its published positions and mine of 2014. J. Cody had already found it in these images.
+- One is the tracklet FPmq1QV in the MPC isolated tracklet file, observed on the same nights.
+- Six are GCS0158 to GCS0163, reported by Gioele Cerati (arXiv:2611.14330) in December 2026 from the same images. My search found all six of his objects in that field, within 0.6 arcseconds.
+- One is [GCD0001](https://skydex.org/gcd0001), also by Gioele Cerati, with an orbit from 2014 to 2018. My three nights alone put it 77 to 102 au from the Sun; his orbit gives about 83 au.
+
+Two more tracks are kept aside, because I could measure their positions on two nights only. The other 13 are listed here.
+
+**Positions.** I measured each object again on the exposures, in two halves of each night when it is bright enough. The coordinates of the images agree with Gaia DR3 within 0.01 arcseconds. For the three objects with a designation, the differences from an orbit that does not use the MPC positions of those nights, fitted together with mine, are 0.04 to 0.08 arcseconds. Three half nights, one each for SLLTNG57, SLLTNG59 and SLLTNG60, are not used: no orbit can explain them together with the others, and a star or a galaxy lies close to each. I chose them after seeing the misfit, so the small residuals of these three objects are partly a result of that choice. The agreement with Gaia is measured on stars; faint objects have larger errors, about 0.1 arcseconds or more.
+
+**Distances.** Three nights cannot give an orbit. They only limit the distance from the Sun in March 2014, if the object is bound to the Sun (eccentricity below 0.95). These are the limits of the orbits that I tried, not confidence intervals. The last column is the signal to noise on the three nights, for the better half of the night when there are two.
+
+| Object | Magnitude | Distance from the Sun (au) | Signal to noise |
+|---|---|---|---|
+| SLLTNG54 | 24.9 | 58 to 80 | 5 / 6 / 7 |
+| SLLTNG55 | 25.5 | 50 to 72 | 5 / 7 / 6 |
+| SLLTNG56 | 25.1 | 38 to 58 | 7 / 7 / 6 |
+| SLLTNG57 | 25.1 | 36 to 54 | 7 / 6 / 6 |
+| SLLTNG58 (weak) | 25.4 | 40 to 60 | 6 / 5 / 6 |
+| SLLTNG59 (weak) | 25.0 | 23 to 40 | 6 / 6 / 8 |
+| SLLTNG60 | 24.6 | 43 to 64 | 6 / 12 / 12 |
+| SLLTNG61 | 24.6 | 32 to 50 | 8 / 18 / 11 |
+| SLLTNG62 | 25.0 | 40 to 60 | 7 / 8 / 8 |
+| SLLTNG63 | 24.7 | 37 to 53 | 6 / 8 / 10 |
+| SLLTNG64 | 24.6 | 47 to 69 | 5 / 16 / 9 |
+| SLLTNG65 | 25.1 | 39 to 59 | 6 / 12 / 8 |
+| SLLTNG66 | 24.8 | 40 to 59 | 8 / 9 / 7 |
+
+**Comparison with known objects.** I found no match for the 13 in the MPC orbit catalogue, in the isolated tracklets, in the MPC service for near duplicates, in the lists of Cerati, Giorgi and Huang et al. or in the tables on Skydex as they were on 1 January 2027. There are limits. Two objects of Cerati, GCT0166 and GCT0732, have no public positions and could not be excluded from their orbits alone. Three objects that the MPC lists from two to seven days of data in February 2015 (2015 DY249, 2015 DN249 and 2015 DL249) do not fit any of the 13, but their orbits are so uncertain that the test is not final. The positions were sent to the MPC on 1 January 2027 and received.
+
+## Added on 1 January 2027, twentieth update
+
+**Six more objects in the images of July 2019 (SLLTNG67 to SLLTNG72).** They are in the fields of Sagittarius already searched, programme 2019A-0915 (PI Peña), r filter, about 50 to 70 minutes of exposure a night from 3 to 6 July 2019 (UTC). My first search joined the nights by using the motion measured inside each night. With nights this short that motion is poorly known, and the search missed objects that are clear in the images. The new one looks for sources on a straight line over three nights, within 0.8 arcseconds, that are stronger when the images are added along the motion than when they are not. SLLTNG68, SLLTNG69 and SLLTNG70 were already on my list, but I had held them back because only two nights were accepted.
+
+Without being told, the same search found eight objects of this page again and two that are probably 2018 MF13 and 2025 NS88. From copies of the sky with shifted nights, 0.02 to 0.2 chance tracks as strong as each of the six are expected in a whole field, and about zero for SLLTNG71.
+
+**Images.** I downloaded the original images again and added each night along the motion, with the stars removed. In about 4700 false tracks placed near the objects, none reached 3 times the noise on three nights. The table gives the signal to noise of a second measurement, with a narrower star mask. The star mask was added after a first measurement, in which star residues were too strong; it is the same for real and false tracks. An independent review by a second AI model (Claude) repeated these tests and accepted all six as candidates, with the cautions below.
+
+| Object | Magnitude | Distance from the Sun (au) | Signal to noise | Nights (UTC) |
+|---|---|---|---|---|
+| SLLTNG67 | 24.0 | 38 to 57 | 15 / 14 / 11 | 3, 5, 6 July |
+| SLLTNG68 | 24.2 | 41 to 61 | 9 / 4 / 7 | 3, 5, 6 July |
+| SLLTNG69 | 24.4 | 31 to 48 | 7 / 7 / 10 | 3, 5, 6 July |
+| SLLTNG70 | 23.8 | 34 to 53 | 12 / 6 / 8 | 3, 5, 6 July |
+| SLLTNG71 | 23.9 | 29 to 46 | 7 / 7 / 8 | 3, 4, 5 July |
+| SLLTNG72 | 24.3 | 38 to 57 | 14 / 13 / 11 | 3, 4, 5 July |
+
+The distances are the limits of the orbits that I tried, if the object is bound to the Sun (eccentricity below 0.95). Three days cannot give an orbit.
+
+**Cautions.**
+
+- The nights used by the search are the same images shown here, so they are not independent evidence. SLLTNG67, SLLTNG70 and SLLTNG71 are also seen on a night that the search did not use. For SLLTNG68 and SLLTNG69 that night is 4 July, which decides nothing (see below). SLLTNG68 is also faint on 5 July, next to a bright star. SLLTNG72 has no such night, because a star covers it: it is the least certain.
+- On 4 July the images of the field of SLLTNG67 to SLLTNG70 are less sharp. The result there depends on how the stars are removed: 7 to 10 times the noise with one method, 0 to 3 with the other, where the noise is two to eight times larger. With the first method the positions are off by up to 0.3 arcseconds. That night is therefore not counted and not listed. The position of SLLTNG71 on 6 July, close to a star, is also left out because it is off by about 0.4 arcseconds. I made these choices after seeing the differences.
+- Each position is the mean of two measurements with different star masks, which differ by 0.02 to 0.16 arcseconds; the listed errors are at least 0.10 arcseconds and at least that difference. The positions agree with a straight line within 0.12 arcseconds in each coordinate. Measured in the same way, SLLTNX20 agrees with its published positions within 0.1 arcseconds.
+
+**Comparison with known objects.** There is no match in the MPC orbit catalogue, the isolated tracklets, the MPC service for near duplicates, the lists of Cerati, Giorgi and Huang et al. or the tables on Skydex. This does not prove that they are new. Many Rubin orbits of Huang et al. rest on a few weeks, and their places in 2019 are uncertain by degrees: R-m7_79.rel0-13 passes about 1 degree from SLLTNG67 and SLLTNG68 and could be one of them, and others of that list cannot be excluded for SLLTNG69, SLLTNG70 and SLLTNG72. The GCT catalogue of Cerati gives no position along the orbit for its objects, so that it could be compared only in part. The positions have not been sent to the MPC yet.
+
+**SLLTNX27 is also [DSO0252](https://skydex.org/dso0252-tno-milky-way-field-2018)**, found independently by Frank Liao in images of June 2018 and published on Skydex on 30 December 2026. The two sets of positions agree within about 0.3 arcseconds. It supports the object, which was among the least certain here.

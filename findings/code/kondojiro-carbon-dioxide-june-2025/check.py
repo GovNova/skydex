@@ -40,12 +40,16 @@ def rock(color, sun, earth, wide=32900.0, white=0.044):
 # --- carbon dioxide and carbon monoxide: rows of lines at T kelvin, seen through a color filter with this full width
 def lines(gas, T):
     n0, up, low, step = {"CO2": (2349.143, 0.38714, 0.39022, 2), "CO": (2143.27, 1.9050, 1.9225, 1)}[gas]
-    L = []
-    for J in range(0, 100, step):
+    lifted, L = {}, []
+    for J in range(0, 100, step):                                 # sunlight lifts a molecule from level J to J + 1 or J - 1 ...
         w = math.exp(-1.4388 * low * J * (J + 1) / T)
-        L.append((1e4 / (n0 + up * (J + 1) * (J + 2) - low * J * (J + 1)), w * (J + 1)))
+        lifted[J + 1] = lifted.get(J + 1, 0.0) + w * (J + 1)
         if J:
-            L.append((1e4 / (n0 + up * (J - 1) * J - low * J * (J + 1)), w * J))
+            lifted[J - 1] = lifted.get(J - 1, 0.0) + w * J
+    for u, w in lifted.items():                                   # ... and from there, level u, it glows, falling to u + 1 or u - 1 (corrected on 1 January 2027)
+        L.append((1e4 / (n0 + up * u * (u + 1) - low * (u + 1) * (u + 2)), w * (u + 1) / (2 * u + 1)))
+        if u:
+            L.append((1e4 / (n0 + up * u * (u + 1) - low * (u - 1) * u), w * u / (2 * u + 1)))
     s = sum(w for _, w in L)
     return [(l, w / s) for l, w in L]
 
@@ -129,20 +133,20 @@ def main():
     T = min(best, key=best.get)
     near = [t for t in best if best[t][0] < best[T][0] + 4]
     print(f"  the glow fits carbon dioxide of {T} kelvin (within two errors {min(near)} to {max(near)}), misfit {best[T][0]:.1f} for {len(p) - 2}")
-    say("temperature", T, 95, 10)
+    say("temperature", T, 90, 10)
     band = best[T][1]
     p = [(shown("CO", 50, c, w), l - h * r, e) for c, l, e, r, w in J if 4.59 < c < 4.73]
     s = sum(a * a / e ** 2 for a, y, e in p)
     co = sum(a * y / e ** 2 for a, y, e in p) / s
     print(f"  carbon monoxide: {100 * co / band:.0f} +- {100 * s ** -0.5 / band:.0f} in 100 of the light of carbon dioxide")
-    say("carbon monoxide, percent", 100 * co / band, -2, 2.5), say("its error", 100 * s ** -0.5 / band, 7, 1.5)
+    say("carbon monoxide, percent", 100 * co / band, -3, 2.5), say("its error", 100 * s ** -0.5 / band, 7, 1.5)
 
     print("4. How much gas")
     Q = leak(band, 3.058, 2.484)
     print(f"  June 2025: {Q:.1e} molecules a second = {Q * KG:.1f} kilograms a second")
     say("kilograms, June 2025", Q * KG, 5, 0.6)
     row = {r["color_um"]: r for r in R}
-    for v, c, light, printed in (("April 2026", "4.2752", 3.68, 13), ("September 2026", "4.2637", 4.26, 13)):
+    for v, c, light, printed in (("April 2026", "4.2752", 3.68, 11), ("September 2026", "4.2637", 4.26, 13)):
         r = row[c]
         q = leak(light / shown("CO2", 50, float(c), float(r["width_um"])), float(r["sun_au"]), float(r["earth_au"]))
         print(f"  {v}: {q:.1e} molecules a second = {q * KG:.0f} kilograms a second")
@@ -187,8 +191,8 @@ def main():
     print("7. The search")
     V = table("visits.csv")
     U = [r for r in V if r["leak_over_error"]]
-    say("bodies", len({r["body"] for r in V}), 4476, 0), say("bodies with a usable look", len({r["body"] for r in U}), 4252, 0)
-    say("looks", len(V), 9736, 0), say("usable looks", len(U), 7965, 0)
+    say("bodies", len({r["body"] for r in V}), 4474, 0), say("bodies with a usable look", len({r["body"] for r in U}), 4250, 0)
+    say("looks", len(V), 9731, 0), say("usable looks", len(U), 7961, 0)
     calls = [r["called_and_then"] for r in U if r["called_and_then"]]
     say("calls", len(calls), 6, 0), say("calls at an empty place in the sky", calls.count("free"), 3, 0)
     P = [(float(r["strength_in_errors"]), r["found_again"] == "yes", r["part"], r["light_found_over_planted"]) for r in table("planted.csv")]
@@ -198,7 +202,7 @@ def main():
     steps = [(4, 5), (5, 6), (6, 7), (7, 8), (8, 10), (10, 99)]
     chance = {s: sum(p[1] for p in P if s[0] <= p[0] < s[1]) / sum(1 for p in P if s[0] <= p[0] < s[1]) for s in steps}
     print("  bodies that would have shown a leak: a rough count here (chance by strength only) and the full one of the entry")
-    for q, full, seen, share in ((3, 106, 4, 8.6), (10, 1162, 3, 0.67), (30, 3630, 2, 0.17), (100, 4179, 1, 0.11)):
+    for q, full, seen, share in ((3, 103, 4, 8.9), (10, 1158, 3, 0.67), (30, 3636, 2, 0.17), (100, 4176, 1, 0.11)):
         miss = {}
         for r in U:
             z = q / float(r["error_1e24_per_s"])
