@@ -13,10 +13,10 @@ CFG = json.load(open(os.path.join(HIER, "einstellungen.json"), encoding="utf-8")
 if CFG.get("test_laufwerk"): CFG["laufwerk"] = CFG["test_laufwerk"]
 _ziel = os.path.join(CFG["laufwerk"], CFG["ordner"], "zwischen")
 os.environ["MPLCONFIGDIR"] = os.environ["TMPDIR"] = _ziel      # nichts auf die interne Platte
-try: import numpy as np, requests, astropy, matplotlib
+try: import numpy as np, requests, astropy, matplotlib, pyarrow, healpy
 except ImportError as e:
-    print(f"Es fehlt das Python-Paket {e.name}. Bitte einmal ausfuehren:\n  python3 -m pip install numpy requests astropy matplotlib"); sys.exit(1)
-import laden, suchen
+    print(f"Es fehlt das Python-Paket {e.name}. Bitte einmal ausfuehren:\n  python3 -m pip install numpy requests astropy matplotlib pyarrow healpy"); sys.exit(1)
+import laden, suchen, sterne
 from laden import melde, Halt
 
 _D = {}
@@ -60,7 +60,7 @@ def lade_kontrollen(netz, sektor, k, c):
     laden.speichere(CFG, p, bild=laden.lade_block(netz, info, xy), namen=np.array([x["name"] for x in z]))
 
 
-def werte_aus(sektor, k, c, n_kuenstlich):
+def werte_aus(sektor, k, c, n_kuenstlich, info, stern):
     d = laden.ordner(CFG, f"s{sektor:04d}", f"k{k}c{c}"); aus = os.path.join(d, "ergebnis.json")
     if os.path.exists(aus): return json.load(open(aus))
     D = laden.lies_chip(CFG, sektor, k, c)
@@ -76,16 +76,19 @@ def werte_aus(sektor, k, c, n_kuenstlich):
         kue = [x for x in p.map(_kuenstlich, [(i, r, CFG["saat"]) for r in range(m) for i in range(n)][:max(n_kuenstlich, 1)], chunksize=4) if x]
     os.remove(alles)
     kont = {namen[i - n]: v for i, v in echt.items() if i >= n}; echt = {i: v for i, v in echt.items() if i < n and v is not None}
+    Z = sterne.auf_chip(info, stern); kt = {x["name"]: x for x in lies_kontrollen(sektor)}
     an = suchen.gleichzeitig(echt, len(echt), None)
-    def fertig(x, ohne):
+    def fertig(x, ohne, ort):
+        sterne.pruefe(x, *ort, Z)
         x["gleichzeitig"] = an(x["t0"], ohne)
         if len(echt) >= 25 and x["gleichzeitig"] > .1: x["gruende"].append("viele Galaxien schlagen gleichzeitig aus (Stoerung)")
     for i, v in echt.items():
-        for x in v: fertig(x, i)
-    for v in kont.values():
-        for x in v or []: fertig(x, -1)
+        for x in v: fertig(x, i, D["xy"][i])
+    for nm, v in kont.items():
+        o = info["wcs"].all_world2pix([[float(kt[nm]["ra"]), float(kt[nm]["dec"])]], 0, quiet=True)[0]
+        for x in v or []: fertig(x, -1, o)
     for x in kue:
-        if x["treffer"]: fertig(x["treffer"], x["i"])
+        if x["treffer"]: fertig(x["treffer"], x["i"], D["xy"][x["i"]])
     r = dict(kam=k, ccd=c, n=n, galaxien=[int(D["idx"][i]) for i in echt], geprueft=len(echt), kuenstlich=kue, kontrollen=kont, stuecke=suchen.segmente(D["zeit"]),
              treffer=[dict(i=int(i), kat=int(D["idx"][i]), px=float(D["xy"][i][0]), py=float(D["xy"][i][1]), **x) for i, v in echt.items() for x in v])
     tmp = aus + ".teil"; json.dump(r, open(tmp, "w"), default=float); os.replace(tmp, aus)
@@ -97,7 +100,7 @@ def bericht(sektor, erg, kat, netz):
     return b.schreibe(CFG, HIER, sektor, erg, kat, netz)
 
 
-REGELDATEIEN = ["laden.py", "suchen.py", "bericht.py", "start.py", "kontrollen_waehlen.py", "grenze.py", "galaxien_100mpc.npz"]
+REGELDATEIEN = ["laden.py", "suchen.py", "sterne.py", "bericht.py", "start.py", "kontrollen_waehlen.py", "grenze.py", "galaxien_100mpc.npz"]
 REGELWERTE = ["max_mpc", "min_breite", "kuenstliche_je_chip", "saat"]
 
 
@@ -109,10 +112,10 @@ def pruefsummen():
 
 
 def pruefe_freigabe(sektor):
-    """Andere Sektoren als der Testsektor 54 erst nach dem Einfrieren der Regeln."""
-    if sektor == 54: return
+    """Andere Sektoren als die Testsektoren 54 und 55 erst nach dem Einfrieren der Regeln."""
+    if sektor in (54, 55): return
     p = os.path.join(HIER, "EINGEFROREN.json")
-    if not os.path.exists(p): raise Halt("Die Regeln sind noch nicht eingefroren. Bis dahin darf nur Sektor 54 laufen.")
+    if not os.path.exists(p): raise Halt("Die Regeln sind noch nicht eingefroren. Bis dahin duerfen nur die Sektoren 54 und 55 laufen.")
     if json.load(open(p))["pruefsummen"] != pruefsummen(): raise Halt("Programm oder Einstellungen weichen von den eingefrorenen Regeln ab. Nicht weitermachen, bitte melden.")
 
 
@@ -138,6 +141,11 @@ def main():
     except OSError: pass
     melde(f"Start, Sektor {sek}. Daten auf {CFG['laufwerk']}, dort {frei:.0f} GB frei.")
     netz = laden.Netz(CFG["gleichzeitige_abrufe"]); a0 = time.time(); tl = tr = 0.; erg = []
+    ra, de = [float(x["ra"]) for x in lies_kontrollen(sek)], [float(x["dec"]) for x in lies_kontrollen(sek)]
+    for k, c in chips:
+        g, _ = laden.galaxien_auf_chip(laden.chip_info(CFG, netz, sek, k, c), kat, CFG["max_mpc"], CFG["min_breite"])
+        if len(g) >= 10: ra += kat["ra"][g].astype(float).tolist(); de += kat["dec"][g].astype(float).tolist()
+    stern = sterne.lade(CFG, netz, sek, np.array(ra), np.array(de)); tl += time.time() - a0
     for nr, (k, c) in enumerate(chips, 1):
         if modus == "alles" and time.time() - a0 > 60 * CFG.get("minuten_je_aufruf", 1e9):
             melde(f"Abschnitt zu Ende, {nr-1} von {len(chips)} Chips fertig. Bitte denselben Befehl noch einmal starten."); sys.exit(3)
@@ -149,7 +157,7 @@ def main():
         n = laden.lade_chip(CFG, netz, kat, sek, k, c, stand)
         if not n: melde(f"Kamera {k}, Chip {c}: zu wenige Galaxien ausserhalb der Milchstrasse, uebersprungen."); continue
         lade_kontrollen(netz, sek, k, c); tl += time.time() - a
-        a = time.time(); r = werte_aus(sek, k, c, CFG["kuenstliche_je_chip"] if modus == "alles" else 48); tr += time.time() - a; erg.append(r)
+        a = time.time(); r = werte_aus(sek, k, c, CFG["kuenstliche_je_chip"] if modus == "alles" else 48, laden.chip_info(CFG, netz, sek, k, c), stern); tr += time.time() - a; erg.append(r)
         gut = [x for x in r["treffer"] if not x["gruende"]]
         rest = (time.time() - a0) / nr * (len(chips) - nr)
         melde(f"  ausgewertet: {r['geprueft']} Galaxien, {len(r['treffer'])} Ausschlaege, {len(gut)} bleiben uebrig." + (f" Noch etwa {rest/60:.0f} Minuten." if nr < len(chips) else ""))

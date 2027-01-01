@@ -1,0 +1,27 @@
+{
+ "eingefroren_am": "2026-12-31T17:35:12Z",
+ "pruefsummen": {
+  "laden.py": "1db4b180950bd8ad347388efa3cc0e26eca35e37ce08bcdcdf088e8821a72234",
+  "suchen.py": "54782c6e0e4072a0ded8b5c0cebdfa2bec9094c53fd99d2c97bd24551702ad2d",
+  "bericht.py": "a4f19299f05dec789c72bf6d053b56b2a5823dfb194d5a850e60af67158d0152",
+  "start.py": "aae7d73fd38cea270f5547477c96c76a4330ca28ff58f4d5cdc00230a6ced78d",
+  "kontrollen_waehlen.py": "cd8741b957ac1a0c863a74a3747554646092cf8cb9614d94ab16e695eeaaf9d6",
+  "grenze.py": "81c41b8729b6d46f1a2c57672b0ce10e92b0b4ef13566eed71e1136a5a88ee8f",
+  "galaxien_100mpc.npz": "03dee70dbf090e6cdb13cb8cba3c0018d2e031a123a34cf686504cdc58eb2d4a",
+  "einstellungen": {
+   "max_mpc": 100,
+   "min_breite": 15,
+   "kuenstliche_je_chip": 200,
+   "saat": 54
+  }
+ },
+ "weitere_dateien": {
+  "REGELN.md": "a1b9873bdd87decb7ac66e77a0452eaefab0caf69a4f25eb47d990efc404b8d7",
+  "LIESMICH.md": "44dc2ec8f424bd077b0cb14f8412db909cdb5961fdab53755b7b94bef0934bd4",
+  "einfrieren.py": "91777c0923ac40c5640bfcd301fab9372c4182658c7b37b6f19cfd280cf318ea",
+  "einstellungen.json": "4b96b0932367c0ea688504ade9cd3998a0f0a024e30594bcf0fbfe231d38398c",
+  "einstellungen_cloud.json": "1ce2b402665cf417b7d858fe4353c8d1fcddb72b6cbfb95aa7892a8822f88635",
+  "kontrollen_s54.csv": "3df83991c66640d78927eecca4782882ec7fb7b7c0217d896e61d006431a06c1",
+  "kontrollen_s55.csv": "61505ca3e70e964859f794d5a83324c1ad94ff320174f64394f5bfa8709543a0"
+ }
+}

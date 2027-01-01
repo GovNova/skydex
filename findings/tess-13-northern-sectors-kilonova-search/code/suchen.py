@@ -8,6 +8,7 @@ RAND = np.hypot(yy - M, xx - M) > 6.2     # aeussere Bildpunkte als Mass fuer St
 FORMEN = [(0.5, 1.5), (0.5, 3.0), (0.8, 6.0)]   # Anstieg in Tagen, Abklingzeit (auf 1/e) in Tagen
 FORM_NACH = 6.0; FORM_VOR = 2.5
 DECKEL = 1.2        # Obergrenze fuer das eigene Rauschmass, in Vielfachen des Chip-Ueblichen
+PUNKT_MAX = 0.6     # hoechster Anteil des mittleren Bildpunkts am Licht im 3x3-Feld
 NR, NG = 8, 5       # Zahl der abgezogenen Stoerungsmuster: eigener Rand, ganzer Chip
 
 
@@ -168,6 +169,9 @@ def pruefe(tr, dQ, b, chip):
     B = _ampbild(d, Q, t, t0, an, ab); c, cy, cx = _schwerpunkt(B, y, x)
     tr.update(formwert=c, cy=float(cy), cx=float(cx), abstand=float(np.hypot(cy - M, cx - M)))
     if c < 0.75: g.append("keine Sternform")
+    # Echtes Licht verteilt sich auf mehrere Bildpunkte
+    tr["punktanteil"] = float(B[y, x] / max(np.clip(B[max(y-1, 0):y+2, max(x-1, 0):x+2], 0, None).sum(), 1e-9))
+    if tr["punktanteil"] > PUNKT_MAX: g.append("fast alles Licht in einem Bildpunkt (Stoerung)")
     nah = B[max(y-3, 0):y+4, max(x-3, 0):x+4]; tr["gegen"] = float(-nah.min() / max(B[y, x], 1e-9))
     if tr["gegen"] > 0.45: g.append("heller und dunkler Fleck nebeneinander (Bildbewegung)")
     # Bewegung: Lage frueh gegen spaet
