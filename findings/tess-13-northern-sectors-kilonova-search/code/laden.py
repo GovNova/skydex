@@ -11,6 +11,9 @@ BASIS = "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/mast/"
 W = 15                      # Kantenlaenge eines Ausschnitts in Bildpunkten
 BIN = 2 / 24                # Zeitschritt nach dem Verkleinern: 2 Stunden
 BLOCK = 12                  # Galaxien je Block
+STREU_HOCH = 20             # starkes Streulicht: Rand ueber dem 20-Fachen seiner ueblichen Schwankung ...
+STREU_ANTEIL = 0.03         # ... in mehr als 3 % der Zeit (Median ueber die Ausschnitte des Chips)
+_y, _x = np.mgrid[:W, :W]; RAND = np.hypot(_y - W // 2, _x - W // 2) > 6.2
 
 
 class Halt(Exception):
@@ -99,7 +102,10 @@ def chip_info(cfg, netz, sektor, kam, ccd):
         zeit = (np.array(t["TSTART"], float) + np.array(t["TSTOP"], float)) / 2
         q = np.array(t["DQUALITY"], int)
         ok = np.where((q == 0) & np.isfinite(np.array(t["CRVAL1"], float)))[0]
-        z = t[ok[len(ok) // 2]]
+        wk = [k for k in t.names if k in ("CRVAL1", "CRVAL2", "CRPIX1", "CRPIX2") or k[:3] in ("CD1", "CD2", "AP_", "BP_") or (k[:2] in ("A_", "B_") and k[-4:] != "DMAX")]
+        g = ok[np.all([np.isfinite(np.array(t[k][ok], float)) for k in wk], 0)]      # nur Aufnahmen mit vollstaendiger Lage
+        if not len(g): raise Halt(f"Kamera {kam}, Chip {ccd}: keine Aufnahme mit vollstaendiger Himmelslage.")
+        z = t[g[np.abs(g - ok[len(ok) // 2]).argmin()]]
         w = {}
         for k in t.names:
             if k in ("CTYPE1", "CTYPE2", "RADESYS"): w[k] = str(z[k])
@@ -175,6 +181,21 @@ def bin_zeiten(info):
     return (np.bincount(inv, info["zeit"][gut]) / anz)[beh], anz[beh]
 
 
+def _randverlauf(bild):
+    r = np.median(bild[:, RAND], 1); return r - np.median(r, 1, keepdims=True)
+
+
+def streulicht(bild):
+    """Anteil der Zeit mit starkem Streulicht auf diesem Chip, dazu die betroffenen Zeitschritte."""
+    r = _randverlauf(bild); m = 1.4826 * np.median(np.abs(r), 1, keepdims=True) + 1e-6
+    return float(np.nanmedian((np.abs(r) > STREU_HOCH * m).mean(1))), np.nanmedian(np.abs(r) / m, 0) > STREU_HOCH
+
+
+def randabzug(bild):
+    """Zieht von jedem Ausschnitt den Helligkeitsverlauf seines Rands ab."""
+    return (bild - _randverlauf(bild)[:, None, None]).astype("f4")
+
+
 def lade_chip(cfg, netz, kat, sektor, kam, ccd, nach_block=None):
     info = chip_info(cfg, netz, sektor, kam, ccd)
     k, xy = galaxien_auf_chip(info, kat, cfg["max_mpc"], cfg.get("min_breite", 0))
@@ -196,5 +217,7 @@ def lies_chip(cfg, sektor, kam, ccd):
     f = sorted(x for x in os.listdir(d) if x.startswith("block_") and x.endswith(".npz"))
     if not f: return None
     t = [np.load(os.path.join(d, x)) for x in f]
-    return dict(bild=np.concatenate([x["bild"] for x in t]), idx=np.concatenate([x["idx"] for x in t]),
+    bild = np.concatenate([x["bild"] for x in t]); (streu, wann) = streulicht(bild); korr = streu > STREU_ANTEIL
+    if korr: bild = randabzug(bild)
+    return dict(bild=bild, streulicht=streu, korrigiert=korr, streuzeit=wann if korr else np.zeros(len(wann), bool), idx=np.concatenate([x["idx"] for x in t]),
                 xy=np.concatenate([x["xy"] for x in t]), zeit=t[0]["zeit"], anz=t[0]["anz"])

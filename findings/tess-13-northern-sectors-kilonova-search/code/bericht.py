@@ -63,6 +63,10 @@ def schreibe(cfg, hier, sektor, erg, kat, netz):
     for a in np.arange(15.5, 19, .5):
         q = [w for _, w in alle if a <= w["mag"] < a + .5]
         if q: Z.append(f"  {a:.1f} bis {a+.5:.1f}   {len(q):4d}   {sum(bool(w['treffer']) for w in q)/len(q):4.0%}   {sum(bool(w['treffer']) and not w['treffer']['gruende'] for w in q)/len(q):4.0%}")
+    Z += ["", "Je Chip: Galaxien, Quote der kuenstlichen Signale von Magnitude 16 bis 17,5, Zeit mit starkem Streulicht:"]
+    for e in erg:
+        q = [bool(w["treffer"] and not w["treffer"]["gruende"]) for w in e["kuenstlich"] if 16 <= w["mag"] < 17.5]
+        Z.append(f"  Kamera {e['kam']} Chip {e['ccd']}   {e['geprueft']:4d}   {np.mean(q) if q else 0:4.0%}   {e['streulicht']:4.0%}" + ("   Rand abgezogen" if e["korrigiert"] else ""))
     kl = os.path.join(hier, f"kontrollen_s{sektor}.csv"); kt = {x["name"]: x for x in csv.DictReader(open(kl, encoding="utf-8"))} if os.path.exists(kl) else {}
     Z += ["", "Bekannte Ausbrueche (Liste stand vorher fest):"]
     for e in erg:

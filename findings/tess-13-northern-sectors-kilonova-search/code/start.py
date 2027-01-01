@@ -67,7 +67,7 @@ def werte_aus(sektor, k, c, n_kuenstlich, info, stern):
     if D is None: return None
     pk = os.path.join(d, "kontrollen.npz"); namen = []; bild = D["bild"]
     if os.path.exists(pk):
-        q = np.load(pk); namen = [str(x) for x in q["namen"]]; bild = np.concatenate([bild, q["bild"]])
+        q = np.load(pk); namen = [str(x) for x in q["namen"]]; bild = np.concatenate([bild, laden.randabzug(q["bild"]) if D["korrigiert"] else q["bild"]])
     n = len(D["idx"]); alles = os.path.join(d, "alles.npz.teil")
     with open(alles, "wb") as f: np.savez(f, bild=bild, zeit=D["zeit"], kontrolle=np.arange(len(bild)) >= n)
     m = max(1, int(np.ceil(n_kuenstlich / n)))
@@ -80,6 +80,7 @@ def werte_aus(sektor, k, c, n_kuenstlich, info, stern):
     an = suchen.gleichzeitig(echt, len(echt), None)
     def fertig(x, ohne, ort):
         sterne.pruefe(x, *ort, Z)
+        if D["streuzeit"][np.abs(D["zeit"] - x["t0"]) < .5].any(): x["gruende"].append("starkes Streulicht zur selben Zeit")
         x["gleichzeitig"] = an(x["t0"], ohne)
         if len(echt) >= 25 and x["gleichzeitig"] > .1: x["gruende"].append("viele Galaxien schlagen gleichzeitig aus (Stoerung)")
     for i, v in echt.items():
@@ -89,7 +90,7 @@ def werte_aus(sektor, k, c, n_kuenstlich, info, stern):
         for x in v or []: fertig(x, -1, o)
     for x in kue:
         if x["treffer"]: fertig(x["treffer"], x["i"], D["xy"][x["i"]])
-    r = dict(kam=k, ccd=c, n=n, galaxien=[int(D["idx"][i]) for i in echt], geprueft=len(echt), kuenstlich=kue, kontrollen=kont, stuecke=suchen.segmente(D["zeit"]),
+    r = dict(kam=k, ccd=c, n=n, streulicht=D["streulicht"], korrigiert=bool(D["korrigiert"]), galaxien=[int(D["idx"][i]) for i in echt], geprueft=len(echt), kuenstlich=kue, kontrollen=kont, stuecke=suchen.segmente(D["zeit"]),
              treffer=[dict(i=int(i), kat=int(D["idx"][i]), px=float(D["xy"][i][0]), py=float(D["xy"][i][1]), **x) for i, v in echt.items() for x in v])
     tmp = aus + ".teil"; json.dump(r, open(tmp, "w"), default=float); os.replace(tmp, aus)
     return r
@@ -100,7 +101,7 @@ def bericht(sektor, erg, kat, netz):
     return b.schreibe(CFG, HIER, sektor, erg, kat, netz)
 
 
-REGELDATEIEN = ["laden.py", "suchen.py", "sterne.py", "bericht.py", "start.py", "kontrollen_waehlen.py", "grenze.py", "galaxien_100mpc.npz"]
+REGELDATEIEN = ["laden.py", "suchen.py", "sterne.py", "bericht.py", "start.py", "kontrollen_waehlen.py", "grenze.py", "verschiebung.py", "galaxien_100mpc.npz"]
 REGELWERTE = ["max_mpc", "min_breite", "kuenstliche_je_chip", "saat"]
 
 
@@ -112,10 +113,10 @@ def pruefsummen():
 
 
 def pruefe_freigabe(sektor):
-    """Andere Sektoren als die Testsektoren 54 und 55 erst nach dem Einfrieren der Regeln."""
-    if sektor in (54, 55): return
+    """Andere Sektoren als die schon durchsuchten Sektoren 54 bis 59 erst nach dem Einfrieren der Regeln."""
+    if sektor in range(54, 60): return
     p = os.path.join(HIER, "EINGEFROREN.json")
-    if not os.path.exists(p): raise Halt("Die Regeln sind noch nicht eingefroren. Bis dahin duerfen nur die Sektoren 54 und 55 laufen.")
+    if not os.path.exists(p): raise Halt("Die Regeln sind noch nicht eingefroren. Bis dahin duerfen nur die Sektoren 54 bis 59 laufen.")
     if json.load(open(p))["pruefsummen"] != pruefsummen(): raise Halt("Programm oder Einstellungen weichen von den eingefrorenen Regeln ab. Nicht weitermachen, bitte melden.")
 
 
