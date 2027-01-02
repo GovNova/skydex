@@ -1,0 +1,12 @@
+sector,name,ztf_mag,result
+56,ZTF22abfjnpj,13.09,passed
+56,ZTF18actxlqb,16.71,passed
+56,ZTF22abfwbgr,18.49,not detected
+56,ZTF19aakiygv,14.8,passed
+57,ZTF17aaaduqw,17.73,"detected, rejected"
+81,ZTF20abjnqcj,16.64,passed
+81,ZTF19aakiygv,16.09,passed
+82,ZTF18abxcues,16.59,passed
+82,ZTF18acxhkka,17.64,"detected, rejected"
+83,ZTF20abrubfr,16.16,passed
+84,ZTF19aaqstxo,17.74,"detected, rejected"

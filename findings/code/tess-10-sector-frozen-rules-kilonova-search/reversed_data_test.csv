@@ -1,0 +1,5 @@
+run,candidates,open_after_shift_check
+not reversed (control),2,0
+brightness reversed,3,3
+time reversed,5,4
+both reversed,3,1

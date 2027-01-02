@@ -1,0 +1,35 @@
+{
+ "eingefroren_am": "2027-01-01T20:05:40Z",
+ "pruefsummen": {
+  "laden.py": "9a70cc2a37b677b6de1acd917308bc9928076a3218938c9290535402b28c9a1e",
+  "suchen.py": "8dc3503e7601fc311c95ad88d3d7b4f270e8dad6b14e820417820c47d0b45cd3",
+  "sterne.py": "bea9e74b4fc0bf23e5774953df2d59c5f1dc8d70456e97e51f1b6738b13e9f22",
+  "bericht.py": "c0ccc4f22fded17be697d869e301ac980fe5a98bfbe6b15107069915ba50db15",
+  "start.py": "fe96a6a250b95d323f8c37c927462ee37cfb8b733c40a11f2499415bcd47bcbd",
+  "kontrollen_waehlen.py": "cd8741b957ac1a0c863a74a3747554646092cf8cb9614d94ab16e695eeaaf9d6",
+  "grenze.py": "81c41b8729b6d46f1a2c57672b0ce10e92b0b4ef13566eed71e1136a5a88ee8f",
+  "verschiebung.py": "f20076e650e7cfc1ef390dd2e7ce899de03981d209b84d45779394a8c971afc6",
+  "galaxien_100mpc.npz": "03dee70dbf090e6cdb13cb8cba3c0018d2e031a123a34cf686504cdc58eb2d4a",
+  "einstellungen": {
+   "max_mpc": 100,
+   "min_breite": 15,
+   "kuenstliche_je_chip": 200,
+   "saat": 54
+  }
+ },
+ "weitere_dateien": {
+  "REGELN.md": "cd1e8947a168571a51a60d43888e02a30c2a95d1a457687f58586a2f5eed7144",
+  "LIESMICH.md": "38a09fc4f43df2ba590a6785e8777f4e8948ba9fcf8d767fa2281f9f83b95b8f",
+  "einfrieren.py": "16f9e2aa9388bd5120572d240bdf7d2cc8b4ab1791a0b0b1782328d5316001bf",
+  "einstellungen.json": "4b96b0932367c0ea688504ade9cd3998a0f0a024e30594bcf0fbfe231d38398c",
+  "einstellungen_cloud.json": "1ce2b402665cf417b7d858fe4353c8d1fcddb72b6cbfb95aa7892a8822f88635",
+  "kontrollen_s54.csv": "3df83991c66640d78927eecca4782882ec7fb7b7c0217d896e61d006431a06c1",
+  "kontrollen_s55.csv": "61505ca3e70e964859f794d5a83324c1ad94ff320174f64394f5bfa8709543a0",
+  "kontrollen_s56.csv": "bfd03cce3ae4f29f627108c7b011cd4a672a628eed6b5f27d7b849a0e06e3aac",
+  "kontrollen_s57.csv": "8860531469f62c8ec5a232012e978e6ccc31cdde1574af3303a3bd025e69c69b",
+  "kontrollen_s58.csv": "55f0b2ee7755613e0785989d0885c5ff1a008561eda8d48e27c7c0b4c232ddb2",
+  "kontrollen_s59.csv": "5d53d642206e041649fe53eb0437ab98fe210889691f618ed81fd024104be025",
+  "EINGEFROREN_fassung1.json": "027281a9b0bf2d60189984c0ee6a77ebe04a082dee4c380b9e7d72f745aeb4d4",
+  "EINGEFROREN_fassung2.json": "60acfb17385c446a3bf89b2880dd96519400c460d2a6564b8229999be4e023bb"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "effective_milky_way_years": 124.6,
+ "searched_milky_way_years": 542.1,
+ "sky_volume_gpc3_yr": 3.02513e-05,
+ "limits": [
+  {
+   "case": "no open event counted",
+   "events_counted": 0,
+   "limit_90_per_gpc3_yr": 214000.0,
+   "limit_95_per_gpc3_yr": 279000.0,
+   "limit_90_by_sky_volume_per_gpc3_yr": 76000.0
+  },
+  {
+   "case": "open events counted (result)",
+   "events_counted": 4,
+   "limit_90_per_gpc3_yr": 744000.0,
+   "limit_95_per_gpc3_yr": 852000.0,
+   "limit_90_by_sky_volume_per_gpc3_yr": 264000.0
+  },
+  {
+   "case": "also J0813+2239, ruled out except at the galaxy's nucleus",
+   "events_counted": 5,
+   "limit_90_per_gpc3_yr": 863000.0,
+   "limit_95_per_gpc3_yr": 979000.0,
+   "limit_90_by_sky_volume_per_gpc3_yr": 307000.0
+  },
+  {
+   "case": "also the explanations that rest on measurements not in the frozen rules",
+   "events_counted": 8,
+   "limit_90_per_gpc3_yr": 1210000.0,
+   "limit_95_per_gpc3_yr": 1344000.0,
+   "limit_90_by_sky_volume_per_gpc3_yr": 430000.0
+  }
+ ]
+}

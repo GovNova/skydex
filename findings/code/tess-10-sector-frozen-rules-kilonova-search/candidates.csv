@@ -1,0 +1,23 @@
+sector,page,camera,ccd,ra_deg,dec_deg,peak_btjd,peak_utc,tess_mag,snr,galaxy,distance_mpc,galaxy_offset_arcsec,blind_1,blind_2,status,cause,explained_by,ztf
+56,3,1,3,349.24071,3.70864,2828.677,2022-09-06 04:14,19.03,11.5,UGC 12475,48.6,18,no,no,explained,image shift,rule written after this candidate was seen,
+57,3,1,3,6.00694,16.48363,2867.649,2022-10-15 03:34,18.13,13.4,NGC 0100,14.1,23,no,no,explained,disturbance of the whole camera,rule written after this candidate was seen,
+71,5,4,4,123.32124,22.65380,3238.952,2023-10-21 10:50,18.47,9.4,AT 2019azh,97.4,20,no,no,ruled out by ZTF,unknown,frozen ZTF rules,"refuted, 97.1% of the area"
+71,1,2,3,61.69058,28.66476,3240.428,2023-10-22 22:16,17.39,8.7,WISEA J040648.20+283919.1,59.2,47,no,no,explained,asteroid (4731) Monicagrady,known object,
+80,5,4,1,251.49245,63.50241,3504.304,2024-07-12 19:18,17.64,20.2,UGC 10551,74.2,64,no,no,explained,"variable galaxy nucleus, Gaia DR3 1631769504382576384 and ZTF19aaumzhb",known object,
+80,1,4,1,266.85501,63.04678,3481.554,2024-06-20 01:18,18.95,10.0,DESI J266.8413+63.0548,78.8,37,unclear,unclear,explained,recurrent variable ZTF18aaploaw,known object,
+81,6,3,4,277.27778,50.33624,3528.970,2024-08-06 11:16,18.28,23.4,WISEA J182900.90+501846.7,95.2,100,no,no,ruled out by ZTF,unknown,frozen ZTF rules,"refuted, 98.6% of the area"
+81,2,4,4,251.49470,63.50244,3507.718,2024-07-16 05:13,17.74,15.7,UGC 10551,74.2,64,unclear,unclear,explained,image shift,frozen rule,
+81,8,4,3,257.88306,72.41650,3527.841,2024-08-05 08:11,15.49,13.1,IC 1254,17.7,51,no,no,explained,image shift,frozen rule,
+82,1,1,2,310.94960,12.51390,3539.187,2024-08-16 16:29,19.09,8.2,PSN J20435314+1230304,64.4,80,unclear,unclear,explained,"variable star, Gaia DR3 1755190101214664576",known object,
+82,5,1,4,333.79700,0.05860,3546.813,2024-08-24 07:30,18.32,13.8,WISEA J221516.05+000431.8,87.5,94,no,unclear,explained,step in two pixels,measurement not in the frozen rules,
+83,2,2,4,338.94490,34.27650,3564.352,2024-09-10 20:26,18.03,21.6,WISEA J223541.84+341601.6,91.4,70,unclear,unclear,explained,"variable star, Gaia DR3 1903896918567333632",known object,
+83,6,2,4,344.74170,31.63130,3564.477,2024-09-10 23:26,17.64,25.1,WISEA J225857.67+313636.0,91.8,77,unclear,no,explained,"variable star, Gaia DR3 1889832412500702720",known object,
+83,8,2,4,345.16030,30.71501,3582.852,2024-09-29 08:26,19.34,9.1,AGC 333351,11.8,84,unclear,unclear,open,unknown,,"not testable, 6.4 of 8 sigma"
+84,5,2,3,349.03180,38.44060,3589.759,2024-10-06 06:12,17.63,20.9,AHC J231609.5+382523,78.0,63,no,no,explained,"stray light, no point source",measurement not in the frozen rules,
+84,1,1,3,1.24084,20.79088,3589.760,2024-10-06 06:13,18.54,9.4,WISEA J000455.95+204642.1,44.4,52,no,no,open,"unknown, probably stray light",,"not testable, no exposure in the window"
+85,7,1,3,26.66162,26.78837,3615.975,2024-11-01 11:23,16.21,18.9,GALEXMSC J014642.06+264808.9,8.9,67,no,no,explained,"stray light, no point source",measurement not in the frozen rules,
+85,1,1,1,40.29857,38.74820,3617.099,2024-11-02 14:22,14.12,16.0,UGC 02165,10.1,47,no,no,explained,"variable star, Gaia DR3 334170725036166272",known object,
+85,8,4,4,262.03005,57.52509,3622.970,2024-11-08 11:16,16.71,15.4,NGC 6385,48.5,48,no,no,explained,image shift and disturbance of the whole chip,frozen rule,
+85,6,4,3,241.40249,68.79869,3629.843,2024-11-15 08:14,18.90,9.1,KAZ 059,95.7,12,unclear,no,open,unknown,,"not testable, no exposure in the window"
+86,5,2,1,68.55123,73.29983,3645.179,2024-11-30 16:17,18.66,14.7,CGCG 328-007,59.3,26,no,no,open,unknown,,"not testable, none in the core window"
+86,1,3,4,337.69277,76.49535,3639.928,2024-11-25 10:16,17.59,14.4,UGC 12069,28.0,56,no,unclear,explained,"variable star, Gaia DR3 2280666568057141376",known object,
